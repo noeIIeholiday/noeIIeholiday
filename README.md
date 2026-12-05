@@ -3,7 +3,7 @@
 <div align="center"/>
 <img src="https://i.postimg.cc/HnGNcFsX/Noelle-Holiday-(1).webp"/> <br><br>
      <br>
-  ꒰ㅤNOELLEㅤ +ㅤ AUBREYㅤ +ㅤ SHELLY
+  ꒰ㅤAUBREYㅤ +ㅤ DIODAㅤ +ㅤ SHELLY
 
 6TEENㅤ+ㅤHEAVY FICTKINㅤ+ ㅤINTROVERT
 

@@ -7,7 +7,7 @@
 
 6TEENㅤ+ㅤHEAVY FICTKINㅤ+ ㅤINTROVERT
 
-GO TO MY [PRONOUNS.CC](https://pronouns.cc/@diodawattz) TO SEE MY BYI AND DNI
+GO TO MY [PRONOUNS.CC](https://pronouns.cc/@rabbito) TO SEE MY BYI AND DNI
   
 SIGN MY [ATABOOK](https://aubergine.atabook.org/) ! !ㅤ꒱
 

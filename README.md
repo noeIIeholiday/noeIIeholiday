@@ -5,7 +5,7 @@
      <br>
   ꒰ㅤAUBREYㅤ +ㅤ RABBITㅤ +ㅤ SHELLY
 
-6TEENㅤ+ㅤHEAVY FICTKINㅤ+ ㅤINTROVERT
+6TEENㅤ+ㅤHEAVY KINNIEㅤ+ ㅤINTROVERT
 
 GO TO MY [PRONOUNS.CC](https://pronouns.cc/@rabbito) TO SEE MY BYI AND DNI
   
